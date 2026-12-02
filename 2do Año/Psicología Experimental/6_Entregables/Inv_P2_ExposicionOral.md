@@ -12,7 +12,7 @@ fuentes:
 - drive: borrador del artículo («Psicología Experimental - Favaloro»)
 skill: ninguna (redacción manual asistida)
 generado: '2026-11-29'
-hash_generado: 38291a9af45d
+hash_generado: 3eb4c8bee116
 ---
 
 # Exposición oral del final: Inducción racional y emocional y falsos recuerdos
@@ -73,7 +73,7 @@ Cada punto tiene sus fuentes y, debajo, el texto para decir (redactado a partir 
 
    > La teoría propone dos tipos de factores para explicar por qué se acepta una *fake news*: **lo que la persona ya cree** y **cómo procesa la información**.
    >
-   > **a) Lo que la persona ya cree: sesgo de confirmación y efecto de congruencia.** El sesgo de confirmación es buscar o interpretar la evidencia de manera parcial a favor de las creencias, expectativas o hipótesis que uno ya tiene (Nickerson, 1998). En la memoria, eso se ve como **efecto de congruencia**: la probabilidad de formar un falso recuerdo a partir de una noticia falsa aumenta cuando su contenido coincide con la ideología de quien la lee (Frenda et al., 2013; Leon et al., 2023). Frenda et al. (2013) proponen el mecanismo: un evento falso congruente con las propias actitudes genera **sensación de familiaridad**, y esa familiaridad interfiere en la atribución de la fuente. Es decir, vuelve al monitoreo de fuentes que vimos recién.
+   > **a) Lo que la persona ya cree: sesgo de confirmación y efecto de congruencia.** El sesgo de confirmación es buscar o interpretar la evidencia de manera parcial a favor de las creencias, expectativas o hipótesis que uno ya tiene (Nickerson, 1998). En la memoria, eso se ve como **efecto de congruencia**: la probabilidad de formar un falso recuerdo a partir de una noticia falsa aumenta cuando su contenido coincide con la ideología de quien la lee (Frenda et al., 2013; Murphy et al., 2021). Frenda et al. (2013) proponen el mecanismo: un evento falso congruente con las propias actitudes genera **sensación de familiaridad**, y esa familiaridad interfiere en la atribución de la fuente. Es decir, vuelve al monitoreo de fuentes que vimos recién.
    >
    > **b) Cómo procesa la información: deliberación.** Las teorías de proceso dual distinguen dos tipos de procesamiento. El **Tipo 1** es automático: las intuiciones aparecen directamente ante el estímulo. El **Tipo 2** es deliberado: puede activarse o no después de esa intuición (Pennycook y Rand, 2021). Sobre qué hace la deliberación frente a una *fake news* hay dos posturas:
    >
@@ -93,13 +93,13 @@ Cada punto tiene sus fuentes y, debajo, el texto para decir (redactado a partir 
    >
    > **Fila de falsas creencias: las tres celdas tienen experimentos.**
    >
-   > - *Congruencia:* Pérez Santángelo y Solovey (2023) hallaron que la concordancia política se asocia con creer en declaraciones de políticos argentinos. Grady et al. (2021) mostraron que una advertencia previa elimina el efecto de congruencia partidaria, pero que este vuelve a las dos semanas.
+   > - *Congruencia:* Leon et al. (2023), con nuestra población, encontraron el efecto solo al sumar recuerdos y creencias, como tendencia y solo en el grupo de prácticas basadas en la evidencia ante noticias contra el psicoanálisis. Pérez Santángelo y Solovey (2023) hallaron que la concordancia política se asocia con creer en declaraciones de políticos argentinos. Grady et al. (2021) mostraron que una advertencia previa elimina el efecto de congruencia partidaria, pero que este vuelve a las dos semanas.
    > - *Modo de procesamiento:* Martel et al. (2020) pidieron evaluar titulares con la emoción o con la razón; apoyarse en la emoción aumentó la creencia en noticias falsas, mientras que la razón no se diferenció del control. Trevors et al. (2021) indujeron emociones antes de leer textos sobre vacunas, en este caso para corregir ideas erróneas.
    > - *Deliberación:* Bago et al. (2020) pidieron una primera respuesta rápida, bajo presión de tiempo y carga de memoria, y después una respuesta sin restricciones. Deliberar redujo la creencia en los titulares falsos, pero no en los verdaderos. Pérez Santángelo y Solovey (2023) hallaron que la reflexión cognitiva se asocia con más escepticismo.
    >
    > **Fila de falsos recuerdos: solo la primera celda tiene experimentos.**
    >
-   > - *Congruencia:* Frenda et al. (2013), con eventos políticos de Estados Unidos; Murphy et al. (2021), con noticias sobre el feminismo; y Leon et al. (2023), con el debate de la psicología en Argentina. Los tres encuentran el efecto, aunque en Leon et al. aparece solo en uno de los grupos.
+   > - *Congruencia:* Frenda et al. (2013), con eventos políticos de Estados Unidos, y Murphy et al. (2021), con noticias sobre el feminismo, encuentran el efecto. Leon et al. (2023) lo buscaron en el debate de la psicología en Argentina y, en los falsos recuerdos por sí solos, no lo encontraron.
    > - *Modo de procesamiento y deliberación:* **no hay experimentos**. Los estudios que manipulan cómo se procesa la información midieron la creencia, no la memoria. Los propios Leon et al. (2023) señalan como línea futura estudiar el pensamiento analítico en esta población.
    >
    > De ahí sale nuestra pregunta: **¿cuál es el efecto de la inducción al pensamiento racional y emocional sobre la formación de falsos recuerdos tras la exposición a *fake news* congruentes con la afinidad terapéutica**, en estudiantes o graduados de Psicología de 18 a 65 años que residen en la Ciudad Autónoma de Buenos Aires o en la provincia de Buenos Aires?
@@ -107,7 +107,7 @@ Cada punto tiene sus fuentes y, debajo, el texto para decir (redactado a partir 
 5. **Nuestra propuesta: partir de Leon et al. (2023) y complementar su experimento.**
    - *Fuentes:* Leon et al. (2023); Martel et al. (2020). El detalle del diseño queda para Metodología.
 
-   > **El experimento de Leon et al. (2023).** Participaron 326 estudiantes y graduados de psicología de universidades argentinas. Según su afinidad, quedaron en un grupo de prácticas basadas en la evidencia o en uno de psicoanálisis. Cada persona vio 20 noticias con titular e imagen: 12 verdaderas y 8 falsas, de las cuales 4 perjudicaban a cada corriente. Ante cada noticia respondía con la escala de cuatro opciones. El grupo de prácticas basadas en la evidencia recordó o creyó más las noticias falsas que dañaban al psicoanálisis; el grupo de psicoanálisis no mostró ese efecto.
+   > **El experimento de Leon et al. (2023).** Participaron 326 estudiantes y graduados de psicología de universidades argentinas. Según su afinidad, quedaron en un grupo de prácticas basadas en la evidencia o en uno de psicoanálisis. Cada persona vio 20 noticias con titular e imagen: 12 verdaderas y 8 falsas, de las cuales 4 perjudicaban a cada corriente. Ante cada noticia respondía con la escala de cuatro opciones. Al sumar recuerdos y creencias, el grupo de prácticas basadas en la evidencia tendió a recordar o creer más las noticias falsas que dañaban al psicoanálisis (*p* = .06); el grupo de psicoanálisis no mostró ese efecto. Analizados por separado, ni los falsos recuerdos ni las falsas creencias difirieron entre grupos.
    >
    > **Cómo lo complementamos.** Mantenemos la población, el tipo de noticias y la escala. Y agregamos lo que falta para responder nuestra pregunta:
    >
@@ -150,8 +150,8 @@ Qué antecedentes cubren cada combinación. (E) = empírico, (T) = teórico.
 
 | | Efecto de congruencia | Modo de procesamiento | Deliberación |
 |---|---|---|---|
-| **Falsas creencias** | Leon et al., 2023 (E); Grady et al., 2021 (E); Pérez Santángelo y Solovey, 2023 (E); Martel et al., 2020 (E, secundario); Bago et al., 2020 (E, secundario); Nickerson, 1998 (T); Pennycook y Rand, 2021 (T); Ecker et al., 2022 (T) | Martel et al., 2020 (E); Trevors et al., 2021 (E); Ecker et al., 2022 (T); Pennycook y Rand, 2021 (T) | Bago et al., 2020 (E); Pérez Santángelo y Solovey, 2023 (E); Pennycook y Rand, 2021 (T); Ecker et al., 2022 (T) |
-| **Falsos recuerdos** | Frenda et al., 2013 (E); Leon et al., 2023 (E); Murphy et al., 2021 (E); Grady et al., 2021 (E, secundario) | **Sin experimentos** (solo teoría: Johnson et al., 1993; Ecker et al., 2022). **Lo cubre este trabajo.** | **Sin experimentos** (solo teoría: Johnson et al., 1993). Este trabajo la aborda solo de forma correlacional, con el tiempo de respuesta. |
+| **Falsas creencias** | Leon et al., 2023 (E; efecto solo al sumar recuerdos y creencias, como tendencia); Grady et al., 2021 (E); Pérez Santángelo y Solovey, 2023 (E); Martel et al., 2020 (E, secundario); Bago et al., 2020 (E, secundario); Nickerson, 1998 (T); Pennycook y Rand, 2021 (T); Ecker et al., 2022 (T) | Martel et al., 2020 (E); Trevors et al., 2021 (E); Ecker et al., 2022 (T); Pennycook y Rand, 2021 (T) | Bago et al., 2020 (E); Pérez Santángelo y Solovey, 2023 (E); Pennycook y Rand, 2021 (T); Ecker et al., 2022 (T) |
+| **Falsos recuerdos** | Frenda et al., 2013 (E); Murphy et al., 2021 (E); Leon et al., 2023 (E; lo buscaron y no lo encontraron); Grady et al., 2021 (E, secundario) | **Sin experimentos** (solo teoría: Johnson et al., 1993; Ecker et al., 2022). **Lo cubre este trabajo.** | **Sin experimentos** (solo teoría: Johnson et al., 1993). Este trabajo la aborda solo de forma correlacional, con el tiempo de respuesta. |
 
 Greifeneder et al. (2021) (T) atraviesa todas las celdas.
 
