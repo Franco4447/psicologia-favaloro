@@ -12,7 +12,7 @@ fuentes:
 - drive: borrador del artículo («Psicología Experimental - Favaloro»)
 skill: ninguna (redacción manual asistida)
 generado: '2026-11-29'
-hash_generado: 3eb4c8bee116
+hash_generado: 530dee1040fc
 ---
 
 # Exposición oral del final: Inducción racional y emocional y falsos recuerdos
@@ -328,13 +328,119 @@ Greifeneder et al. (2021) (T) atraviesa todas las celdas.
 
 ## 3. Resultados
 
+### Guion
+
 - [COMPLETAR]
+
+### Preguntas probables del tribunal
+
+*Fuente de los datos:* borrador del artículo en el Drive (sección «Resultados»). Ahí la hipótesis de la afinidad figura como **H2**; en esta exposición es **C4**.
+
+- **¿Por qué usaron Kruskal-Wallis y no un ANOVA?**
+  > Porque los falsos recuerdos no cumplían la normalidad: la distribución estaba muy cargada en cero (Shapiro-Wilk, *p* < .01). El plan de análisis ya preveía elegir la prueba según los supuestos, y Kruskal-Wallis es la alternativa no paramétrica para comparar tres grupos. Como tamaño del efecto informamos ε².
+
+- **¿Se sostuvo H1?**
+  > No. Los falsos recuerdos fueron algo más altos en Razón (*M* = 0.33) y en Emoción (*M* = 0.30) que en Control (*M* = 0.13), pero la diferencia no fue significativa: *H*(2) = 1.21, *p* = .545, ε² = .018. Además, el grupo Emoción ni siquiera superó al grupo Razón, que era lo que predecía H1.
+
+- **¿Por qué hubo tan pocos falsos recuerdos?**
+  > El 81.4 % de los participantes no dio ninguno, y nadie dio más de dos sobre ocho posibles. Es un efecto piso: con tan poca variabilidad es muy difícil detectar diferencias entre grupos. No es raro en esta población: en Leon et al. (2023) la mediana de falsos recuerdos también fue 0 en los dos grupos. Algunas explicaciones posibles, que retomamos en la discusión:
+  > - Las noticias eran muy específicas del campo.
+  > - Hubo una sola sesión, sin un intervalo entre la lectura y la evaluación.
+  > - Pudo pesar la deseabilidad social en una muestra de estudiantes y profesionales.
+
+- **¿Funcionó la manipulación?**
+  > Solo en parte.
+  > - **Recordaron la consigna:** acertaron qué se les había pedido el 73.9 % del grupo Emoción y el 95.8 % del grupo Razón, χ²(1, *N* = 47) = 24.18, *p* < .001.
+  > - **No evaluaron distinto:** en las escalas de 1 a 5 no hubo diferencias entre grupos en el uso de la emoción ni en el de la razón. En todos los grupos, incluido el control, la razón quedó alta (medias de 4.00 a 4.17) y la emoción baja (de 2.00 a 2.30).
+  >
+  > Es decir, recordaban la consigna, pero no hay evidencia de que la siguieran. Por eso el resultado nulo de H1 no permite concluir que el modo de procesamiento no influye: es posible que la inducción no haya llegado a cambiarlo. En Martel et al. (2020), en cambio, esas mismas escalas sí diferían entre grupos.
+
+- **¿Qué pasó con la afinidad terapéutica (C4)?**
+  > En un ANOVA de 3 × 2, la interacción entre inducción y afinidad fue significativa: *F*(2, 64) = 3.18, *p* = .048, η²p = .09.
+  > - **Psicoanálisis:** no hubo diferencias entre inducciones.
+  > - **Cognitivo-conductual:** sí las hubo. Tuvieron al menos un falso recuerdo 4 de 12 participantes con la inducción racional, 1 de 12 con la emocional y ninguno del control. La diferencia entre Razón y Control dio *p* = .019.
+  >
+  > Pero el apoyo es débil:
+  > - Los residuos no eran normales.
+  > - Con un ANOVA de rangos alineados, que es la prueba robusta equivalente, la interacción no fue significativa (*p* = .115).
+  > - Se apoya en muy pocas personas por celda.
+  >
+  > Lo presentamos como un hallazgo exploratorio, no como una confirmación.
+
+- **¿Por qué las comparaciones de Dunn no tienen corrección por comparaciones múltiples?**
+  > Es una debilidad del análisis, y la reconocemos. El plan de análisis preveía corregir con Holm. Con tres comparaciones, Holm exige *p* < .0167 para la más chica, y el *p* = .019 de Razón contra Control no llega a ese umbral. Es una razón más para leer el resultado de la afinidad con cautela.
+
+- **¿Y las falsas creencias (C1)?**
+  > Fueron bastante más frecuentes que los falsos recuerdos: el 58.6 % dio al menos una. Pero no hubo diferencias entre grupos: *H*(2) = 1.43, *p* = .490. Además, la dirección fue contraria a la esperada: el control tuvo más (*M* = 1.61) que Razón (1.29) y Emoción (1.04). C1 no se sostuvo.
+
+- **¿Los recuerdos verdaderos confirman C2?**
+  > Son coherentes con C2: no hubo diferencias entre grupos, *H*(2) = 0.36, *p* = .836. Pero que no haya diferencias no demuestra que los grupos sean iguales. No podemos afirmar que la inducción no afecte el recuerdo de lo verdadero.
+
+- **¿Qué mostró el tiempo de respuesta (C3)?**
+  > El grupo Emoción respondió en promedio más rápido que el grupo Razón (4.30 s frente a 4.97 s), en la dirección esperada. Pero la diferencia no fue significativa: *U* = 191, *p* = .072, *r*rb = −.31. Entre los tres grupos tampoco hubo diferencias. C3 no se sostuvo; queda como una tendencia.
+
+- **¿Tenían suficiente muestra para detectar un efecto?**
+  > Probablemente no. No calculamos el tamaño de muestra antes de empezar. Con 23 o 24 personas por grupo, un efecto tan chico como el observado (ε² = .018) y una variable con tan poca variabilidad, el estudio tenía poca potencia. Es la primera limitación que señalamos.
+
+- **¿Los grupos eran comparables?**
+  > Sí, en lo que medimos. La proporción de mujeres y de cada afinidad fue casi igual en los tres grupos. La edad no difirió de forma significativa, *H*(2) = 4.51, *p* = .105, aunque el grupo Razón fue el más joven (*M* = 30.7) y el control el de mayor edad (*M* = 36.9).
 
 ---
 
 ## 4. Discusión y conclusión
 
+### Guion
+
 - [COMPLETAR]
+
+### Preguntas probables del tribunal
+
+*Fuentes:* resultados y lista de limitaciones del borrador del artículo en el Drive. Las explicaciones son posibles, no comprobadas, y conviene presentarlas así.
+
+- **¿Qué concluyen?**
+  > En esta muestra, una consigna breve para evaluar las noticias con la emoción o con la razón no modificó la cantidad de falsos recuerdos ni de falsas creencias ante *fake news* congruentes. Los falsos recuerdos fueron poco frecuentes, y las falsas creencias, bastante más. La conclusión tiene un límite: los participantes recordaban la consigna, pero no informaron haber evaluado distinto. Por eso no podemos decir que el modo de procesamiento no influye. Lo que podemos decir es que esta inducción no alcanzó para cambiarlo.
+
+- **¿Por qué no replicaron a Martel et al. (2020)?**
+  > Hay varias diferencias entre los dos estudios que pueden explicarlo:
+  > - Martel midió **creencia**; nosotros, sobre todo, **memoria**.
+  > - Ellos usaron noticias políticas; nosotros, noticias muy específicas del campo de la psicología.
+  > - Ellos tuvieron casi 3.900 participantes; nosotros, 70.
+  > - Las consignas son una traducción que no está validada en la Argentina.
+  > - En su estudio la manipulación cambió el uso autoinformado de emoción y razón; en el nuestro no.
+  >
+  > Con esa última diferencia, lo más probable es que la inducción haya sido débil en nuestras condiciones.
+
+- **¿Cómo interpretan que la inducción racional aumentara los falsos recuerdos en el grupo cognitivo-conductual?**
+  > Con mucha cautela, porque no es un resultado robusto: depende de cuatro personas, no sobrevive a la prueba no paramétrica y no tiene corrección por comparaciones múltiples. Si se confirmara, iría en contra de H1 y se acercaría más a la postura del razonamiento motivado: deliberar llevaría a aceptar más lo que coincide con la propia postura (Pennycook y Rand, 2021). Además, es el mismo lado del debate en el que Leon et al. (2023) vieron el efecto de congruencia, en el grupo de prácticas basadas en la evidencia. Lo planteamos como una pregunta para un estudio con más muestra, no como una conclusión.
+
+- **¿Cuáles son las principales limitaciones?**
+  > - **Muestra:** chica, no probabilística y con un 87 % de mujeres.
+  > - **Efecto piso:** casi no hubo falsos recuerdos.
+  > - **Inducción:** no validada en la Argentina, y la manipulación no cambió el procesamiento autoinformado.
+  > - **Sin medida previa:** no sabemos si cada persona tiende a pensar más con la emoción o con la razón.
+  > - **Una sola sesión:** sin el intervalo de días que da lugar a la consolidación.
+  > - **Tiempo de lectura:** 15 segundos por noticia pudo ser mucho tiempo y dar a todos margen para deliberar.
+  > - **Deseabilidad social:** en una muestra de profesionales, reconocer un recuerdo falso puede costar.
+  > - **Diseño:** la congruencia es constante y la asignación fue una aleatorización restringida.
+
+- **¿Qué harían distinto?**
+  > - Una muestra más grande, con el tamaño calculado antes de empezar.
+  > - Una prueba piloto de la inducción, para comprobar que cambia el modo de procesamiento antes de aplicarla.
+  > - Una medida previa de la predisposición emocional o racional de cada persona.
+  > - Una segunda sesión días después, como hicieron Leon et al. (2023), para evaluar la memoria tras la consolidación.
+  > - Diseños factoriales: por ejemplo, advertencia previa × inducción (Grady et al., 2021), o noticias congruentes e incongruentes para estimar también el efecto de la congruencia.
+
+- **¿Sirve de algo un resultado nulo?**
+  > Sí, por tres razones:
+  > - Muestra que una consigna breve no alcanza para modificar la memoria en esta población, y eso orienta los diseños siguientes.
+  > - Aporta un dato de base: en estudiantes y graduados de Psicología, los falsos recuerdos ante este tipo de noticias son poco frecuentes, igual que en Leon et al. (2023), y las falsas creencias, bastante más.
+  > - Publicar resultados nulos ayuda a que la literatura no muestre solo los efectos que funcionaron.
+
+- **¿El contenido de las noticias pesó más que la inducción?**
+  > Es una de las preguntas que nos dejó el estudio. Las noticias tocaban la propia corriente de cada participante, y es posible que eso tenga más peso que una consigna leída al principio. El diseño no permite comprobarlo, porque la congruencia fue igual para todos. Para responderlo haría falta un diseño que también varíe la congruencia.
+
+- **¿Qué implicancia práctica tiene?**
+  > Con prudencia, por el tamaño de la muestra: entre estudiantes y graduados de Psicología, las noticias falsas se creen bastante más de lo que se «recuerdan». La mayoría dio al menos una falsa creencia, aunque casi nadie formó un falso recuerdo. Eso sugiere que el riesgo principal está en aceptar el contenido, más que en recordarlo como vivido, y que pedir que se evalúe «con la razón» no protege por sí solo.
 
 ---
 
