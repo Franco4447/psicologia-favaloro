@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Boissin et al. (2022): cómo fue el experimento</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 210mm; height: 297mm; }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif; color: #1d2430;
+    font-size: 9.8pt; line-height: 1.28;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    background: #fff;
+  }
+  .page { width: 210mm; height: 297mm; padding: 9mm 11mm 7mm; display: flex; flex-direction: column; }
+  header { border-bottom: 2px solid #1d2430; padding-bottom: 2mm; margin-bottom: 2.5mm; }
+  h1 { font-size: 15.5pt; font-weight: 700; letter-spacing: -0.2px; }
+  .sub { font-size: 9pt; color: #4a5566; margin-top: 1mm; }
+
+  .step { display: grid; grid-template-columns: 9mm 1fr; column-gap: 3mm; }
+  .num { width: 8mm; height: 8mm; border-radius: 50%; background: #1d2430; color: #fff;
+         font-weight: 700; font-size: 11pt; display: flex; align-items: center; justify-content: center; margin-top: 0.3mm; }
+  .step h2 { font-size: 11pt; font-weight: 700; margin-bottom: .8mm; line-height: 8mm; }
+  .down { text-align: center; color: #1d2430; font-size: 10pt; line-height: 1; margin: .6mm 0 .8mm; }
+
+  .box { border: 1.3px solid #1d2430; border-radius: 2.5mm; padding: 1.6mm 2.8mm; background: #fff; }
+  .question { font-size: 11pt; background: #eef2f7; }
+  .question b { font-weight: 700; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+  .tag { display: inline-block; font-size: 8pt; font-weight: 700; letter-spacing: .4px; text-transform: uppercase;
+         border: 1px solid #1d2430; border-radius: 1mm; padding: 0 1.4mm; margin-bottom: 1mm; }
+  .ex { font-size: 9.3pt; }
+  .ex .q { font-style: italic; margin: .6mm 0 1mm; }
+  .ex .ans { font-size: 9pt; }
+  .ok { font-weight: 700; }
+  .note { font-size: 8.4pt; color: #3c4656; margin-top: 1mm; }
+
+  /* diseño */
+  .design { display: grid; grid-template-columns: 31mm 6mm 1fr; align-items: center; }
+  .who { text-align: center; font-size: 9.2pt; background: #eef2f7; }
+  .who b { display: block; font-size: 10pt; }
+  .split { position: relative; height: 100%; }
+  .split svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .lanes { display: grid; grid-template-rows: 1fr 1fr; gap: 2.5mm; }
+  .lane { display: grid; grid-template-columns: 26mm 0.75fr 4mm 1.45fr 4mm 0.95fr; align-items: stretch; }
+  .lane .arrow { display: flex; align-items: center; justify-content: center; font-size: 11pt; }
+  .lane .box { padding: 1.4mm 2mm; font-size: 8.9pt; text-align: center; display: flex; flex-direction: column; justify-content: center; }
+  .grp { font-weight: 700; font-size: 9.4pt; }
+  .train .grp, .train .key { background: #e3f1e3; }
+  .ctrl .grp, .ctrl .key { background: #f0f0f0; }
+  .key b { font-weight: 700; }
+  .small { font-size: 8.2pt; color: #3c4656; }
+
+  /* dos respuestas */
+  .resp { display: grid; grid-template-columns: 1fr 7mm 1fr; align-items: stretch; }
+  .resp .arrow { display: flex; align-items: center; justify-content: center; font-size: 13pt; }
+  .resp .box { font-size: 9.3pt; }
+  .resp h3 { font-size: 10pt; margin-bottom: .6mm; }
+  .fast { background: #fff4e0; }
+  .slow { background: #e6eefb; }
+  .patterns { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2mm; margin-top: 1.5mm; }
+  .pat { border: 1.1px solid #1d2430; border-radius: 2mm; padding: 1mm 1.5mm; font-size: 8.4pt; text-align: center; line-height: 1.2; }
+  .pat b { display: block; font-size: 12pt; letter-spacing: 1px; }
+  .pat.hl { border-width: 2.2px; }
+
+  /* retest */
+  .retest { display: grid; grid-template-columns: 1.25fr 4mm 1fr 4mm 1fr 4mm 1fr; align-items: stretch; }
+  .retest .box { font-size: 8.9pt; text-align: center; padding: 1.4mm 2mm; display: flex; flex-direction: column; justify-content: center; }
+  .retest .arrow { display: flex; align-items: center; justify-content: center; font-size: 11pt; }
+
+  /* resultados */
+  .results { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; }
+  .res { background: #fbf7ea; font-size: 9pt; }
+  .res h3 { font-size: 10pt; margin-bottom: 1mm; }
+  .big { font-size: 11pt; font-weight: 700; }
+
+  footer { margin-top: auto; padding-top: 2mm; border-top: 1px solid #9aa3b0; font-size: 7.8pt; color: #4a5566; }
+  footer i { font-style: italic; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>Boissin et al. (2022): cómo fue el experimento</h1>
+    <div class="sub">Material de apoyo para seguir la exposición · Procesos Básicos III, examen final</div>
+  </header>
+
+  <!-- 1 -->
+  <div class="step">
+    <div class="num">1</div>
+    <div>
+      <h2>La pregunta</h2>
+      <div class="box question">Después de un entrenamiento breve, ¿la gente aprende a <b>corregir su error pensando más</b>, o pasa a <b>intuir bien desde el principio</b>?</div>
+    </div>
+  </div>
+  <div class="down">▼</div>
+
+  <!-- 2 -->
+  <div class="step">
+    <div class="num">2</div>
+    <div>
+      <h2>Los problemas: el estereotipo y la lógica apuntan a respuestas distintas</h2>
+      <div class="two">
+        <div class="box ex">
+          <span class="tag">Estudio 1A · tasas base</span>
+          <div class="q">«De 1000 personas, 995 son técnicos informáticos y 5 son boxeadores. Se elige una al azar: es fuerte. ¿Qué es más probable?»</div>
+          <div class="ans">Estereotipo → boxeador · Proporción → <span class="ok">técnico ✔</span></div>
+        </div>
+        <div class="box ex">
+          <span class="tag">Estudio 2A · conjunción</span>
+          <div class="q">«Emery, 30 años, estudió robótica y le gusta la IA. ¿Qué es más probable: que sea cajero, o cajero y hacker?»</div>
+          <div class="ans">Estereotipo → cajero y hacker · Lógica → <span class="ok">cajero ✔</span> (dos cosas juntas nunca son más probables que una sola)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="down">▼</div>
+
+  <!-- 3 -->
+  <div class="step">
+    <div class="num">3</div>
+    <div>
+      <h2>El diseño: dos grupos, antes y después</h2>
+      <div class="design">
+        <div class="box who"><b>Participantes</b>adultos online<br>1A: 101<br>2A: 100<br><span class="small">asignados al azar</span></div>
+        <div class="split">
+          <svg viewBox="0 0 26 100" preserveAspectRatio="none">
+            <path d="M0 50 H10 M10 23 V77 M10 23 H24 M10 77 H24" fill="none" stroke="#1d2430" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
+          </svg>
+        </div>
+        <div class="lanes">
+          <div class="lane train">
+            <div class="box grp">Entrenamiento<span class="small">1A: 50 · 2A: 46</span></div>
+            <div class="box"><b>ANTES</b><span class="small">12 problemas</span></div>
+            <div class="arrow">▶</div>
+            <div class="box key"><b>3 problemas + explicación breve</b><span class="small">de la respuesta correcta y del error típico</span></div>
+            <div class="arrow">▶</div>
+            <div class="box"><b>DESPUÉS</b><span class="small">12 problemas nuevos</span></div>
+          </div>
+          <div class="lane ctrl">
+            <div class="box grp">Control<span class="small">1A: 51 · 2A: 54</span></div>
+            <div class="box"><b>ANTES</b><span class="small">12 problemas</span></div>
+            <div class="arrow">▶</div>
+            <div class="box key"><b>3 problemas sin explicación</b><span class="small">la ven recién al final</span></div>
+            <div class="arrow">▶</div>
+            <div class="box"><b>DESPUÉS</b><span class="small">12 problemas nuevos</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="note">En ANTES y DESPUÉS hay problemas con conflicto (los del paso 2), sin conflicto (estereotipo y lógica coinciden), neutros (sin estereotipo) y de transferencia (otras tareas de razonamiento).</div>
+    </div>
+  </div>
+  <div class="down">▼</div>
+
+  <!-- 4 -->
+  <div class="step">
+    <div class="num">4</div>
+    <div>
+      <h2>Cada problema de ANTES y DESPUÉS se responde dos veces</h2>
+      <div class="resp">
+        <div class="box fast">
+          <h3>① Respuesta rápida = intuición</h3>
+          3 segundos (5 en conjunción), mientras se memoriza un patrón de 4 cruces en una grilla de 3 × 3. Así no hay tiempo ni memoria libre para deliberar.
+        </div>
+        <div class="arrow">▶</div>
+        <div class="box slow">
+          <h3>② Respuesta pensada = deliberación</h3>
+          El mismo problema otra vez, sin límite de tiempo y sin el patrón para memorizar.
+        </div>
+      </div>
+      <div class="patterns">
+        <div class="pat"><b>00</b>mal y mal<br>sesgo</div>
+        <div class="pat hl"><b>01</b>mal → bien<br>se corrigió pensando</div>
+        <div class="pat"><b>10</b>bien → mal</div>
+        <div class="pat hl"><b>11</b>bien y bien<br>acertó por intuición</div>
+      </div>
+    </div>
+  </div>
+  <div class="down">▼</div>
+
+  <!-- 5 -->
+  <div class="step">
+    <div class="num">5</div>
+    <div>
+      <h2>Dos meses después (estudios 1B y 2B)</h2>
+      <div class="retest">
+        <div class="box">Vuelven solo los entrenados<span class="small">1B: 34 de 50 · 2B: 41 de 46</span></div>
+        <div class="arrow">▶</div>
+        <div class="box"><b>ANTES</b><span class="small">problemas nuevos</span></div>
+        <div class="arrow">▶</div>
+        <div class="box">Segundo entrenamiento</div>
+        <div class="arrow">▶</div>
+        <div class="box"><b>DESPUÉS</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="down">▼</div>
+
+  <!-- 6 -->
+  <div class="step">
+    <div class="num">6</div>
+    <div>
+      <h2>Qué encontraron</h2>
+      <div class="results">
+        <div class="box res">
+          <h3>Suben los «11», no los «01»</h3>
+          Los entrenados pasaron a acertar ya en la respuesta rápida; corregirse pensando no aumentó.
+          <div class="small" style="margin-top:1mm">Tasas base: «11» +48 puntos</div>
+        </div>
+        <div class="box res">
+          <h3>Dura, aunque baja</h3>
+          Respuesta rápida correcta en tasas base, de quienes volvieron:
+          <div class="big" style="margin-top:.8mm">28 % → 76 % → 59 %</div>
+          <div class="small">antes · después · a los 2 meses</div>
+        </div>
+        <div class="box res">
+          <h3>Muy específico</h3>
+          No mejoraron otras tareas de razonamiento ni los problemas neutros, sin estereotipo.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Fuente: Boissin, E., Caparos, S., Voudouri, A., y De Neys, W. (2022). Debiasing System 1: Training favours logical over stereotypical intuiting. <i>Judgment and Decision Making, 17</i>(4), 646-690. https://doi.org/10.1017/S1930297500008895
+  </footer>
+</div>
+</body>
+</html>
