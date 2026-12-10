@@ -1,0 +1,14 @@
+graph TD
+  R["RECURSO COMÚN<br>cada uno gana pescando más;<br>si todos lo hacen, pierde el grupo"]:::preg
+  R --> B["BANDAS DE PUERTO<br>8 a 50 barcos<br>territorios no oficiales"]:::caso
+  B --> C["Defensa costosa:<br>cortar trampas<br>ilegal y riesgoso"]:::caso
+  B --> N["Normas: quién entra;<br>no sacar langostas chicas<br>ni hembras con huevos"]:::caso
+  B --> LEY["Años 70: límites en 4 islas<br>1995: ley de 7 zonas"]:::caso
+  C --> AX["Condiciones de Axelrod y Trivers:<br>reencuentro, reconocimiento, castigo"]:::concl
+  N --> AX
+  LEY --> DW["Darwin: prosperan los grupos<br>que cooperan"]:::concl
+  classDef preg fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef teo fill:#ede9fe,stroke:#6d28d9,color:#0f172a
+  classDef caso fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef ojo fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  classDef concl fill:#dcfce7,stroke:#15803d,color:#0f172a
