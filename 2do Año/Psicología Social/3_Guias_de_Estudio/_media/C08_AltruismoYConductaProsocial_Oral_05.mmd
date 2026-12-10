@@ -1,0 +1,16 @@
+graph TD
+  M["DILEMA DEL PRISIONERO<br>Tentación 5 > Cooperar 3 > Castigo 1 > Ingenuo 0"]:::preg
+  M --> U["UNA jugada:<br>traicionar es lo único estable"]:::ojo
+  M --> T["Torneo REPETIDO de Axelrod<br>200 jugadas · 14 y 62 estrategias"]:::caso
+  T --> TFT["Gana TIT FOR TAT · Rapoport<br>coopera primero y después<br>copia al otro"]:::teo
+  TFT --> R1["Nunca traiciona<br>primero"]:::teo
+  TFT --> R2["Responde a<br>la traición"]:::teo
+  TFT --> R3["Perdona"]:::teo
+  R1 --> CON["CONDICIÓN: sombra del futuro<br>volver a encontrarse · no perderse<br>en un mar anónimo"]:::concl
+  R2 --> CON
+  R3 --> CON
+  classDef preg fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef teo fill:#ede9fe,stroke:#6d28d9,color:#0f172a
+  classDef caso fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef ojo fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  classDef concl fill:#dcfce7,stroke:#15803d,color:#0f172a

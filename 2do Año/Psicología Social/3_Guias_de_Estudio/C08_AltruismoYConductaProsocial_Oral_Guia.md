@@ -14,7 +14,7 @@ fuentes:
 - archivo: 1_Bibliografia_Original/Global_2doC_LineamientosRecuperatorioYFinal.pdf
 skill: guia-estudio
 generado: '2026-11-23'
-hash_generado: 7e1849585cbd
+hash_generado: a128eac371ef
 ---
 
 # Final reducido: altruismo y conducta prosocial · Guía oral
@@ -59,29 +59,60 @@ graph TD
 
 ![Diagrama 01](_media/C08_AltruismoYConductaProsocial_Oral_01.png)
 
-```mermaid
-graph LR
-  O["Alguien necesita ayuda"] --> B["Empatía-altruismo<br>(Batson): ayudo por el otro"]
-  O --> C["Alivio del estado negativo<br>(Cialdini): ayudo para dejar de sentirme mal"]
-  O --> S["Alegría empática<br>(Smith et al.): ayudo para lograr algo"]
-  O --> G["Determinismo genético<br>(Burnstein): ayudo a quien comparte mis genes"]
-  B --> D["Motivo desinteresado"]
-  C --> I["Motivo egoísta"]
-  S --> I
-  G --> I
-```
-
-![Diagrama 02](_media/C08_AltruismoYConductaProsocial_Oral_02.png)
 
 ## Guion por bloques
 
 ### 0:00-1:00 · Apertura
+
+```mermaid
+graph TD
+  Q["¿Por qué cooperamos<br>si traicionar paga más?"]:::preg
+  Q --> PS["CONDUCTA PROSOCIAL<br>toda conducta social positiva,<br>con o sin motivo altruista"]:::teo
+  PS -->|"la incluye, más estricta"| AL["ALTRUISMO biológico<br>beneficia a un no pariente<br>a un costo propio"]:::teo
+  Q --> R1
+  subgraph REC["Recorrido"]
+    direction LR
+    R1["1. Motivos"] --> R2["2. Evolución"] --> R3["3. Axelrod"] --> R4["4. Golden Balls"] --> R5["5. Langosta"] --> R6["6. Límite de<br>la empatía"]
+  end
+  classDef preg fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef teo fill:#ede9fe,stroke:#6d28d9,color:#0f172a
+  classDef caso fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef ojo fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  classDef concl fill:#dcfce7,stroke:#15803d,color:#0f172a
+```
+
+![Diagrama 02](_media/C08_AltruismoYConductaProsocial_Oral_02.png)
+
 
 - **Pregunta:** «Si traicionar siempre paga más, ¿por qué cooperamos?».
 - **Definiciones:** la **conducta prosocial** es toda conducta social positiva, con o sin motivación altruista (Cátedra de Psicología Social, 2026i, diapositiva 6). El **altruismo**, en sentido biológico, beneficia a otro organismo no emparentado a un costo propio (diapositiva 31).
 - **Recorrido:** voy a ir de los motivos de quien ayuda a la evolución, de ahí a un experimento con computadoras y a dos casos reales, uno de una sola jugada y otro de toda una vida, para terminar con un límite de la empatía.
 
 ### 1:00-4:30 · ¿Por qué ayudamos? Las cuatro explicaciones
+
+```mermaid
+graph TD
+  O["Alguien necesita ayuda"]:::preg
+  O --> EM["Lo que mueve:<br>la EMOCIÓN de quien ayuda"]
+  O --> GE["Lo que mueve:<br>los GENES"]
+  EM --> B["EMPATÍA-ALTRUISMO · Batson<br>ayudo por el otro<br>Exp.: acepta recibir las descargas<br>Cialdini lo critica:<br>superposición yo-otro"]:::teo
+  EM --> C["ALIVIO DEL ESTADO NEGATIVO · Cialdini<br>ayudo para dejar de sentirme mal<br>la empatía no hace falta"]:::teo
+  EM --> S["ALEGRÍA EMPÁTICA · Smith et al.<br>ayudo para lograr algo<br>necesito saber que funcionó"]:::teo
+  GE --> G["DETERMINISMO GENÉTICO<br>ayudo a quien comparte<br>mis genes"]:::teo
+  B --> X["Baron y Byrne: motivos mixtos,<br>egoístas y desinteresados"]:::concl
+  C --> X
+  S --> X
+  G --> X
+  X --> F["Además del motivo,<br>hay que mirar la SITUACIÓN"]:::concl
+  classDef preg fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef teo fill:#ede9fe,stroke:#6d28d9,color:#0f172a
+  classDef caso fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef ojo fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  classDef concl fill:#dcfce7,stroke:#15803d,color:#0f172a
+```
+
+![Diagrama 03](_media/C08_AltruismoYConductaProsocial_Oral_03.png)
+
 
 Baron y Byrne (2005, p. 37) ordenan cuatro teorías. Las tres primeras ponen el acento en la **emoción** de quien ayuda; la cuarta, en los **genes**.
 
@@ -97,6 +128,26 @@ Baron y Byrne (2005, p. 37) ordenan cuatro teorías. Las tres primeras ponen el 
 
 ### 4:30-7:00 · El desafío evolutivo: parentesco, herencia y reciprocidad
 
+```mermaid
+graph TD
+  P["EL PROBLEMA<br>el altruismo le cuesta al individuo<br>y beneficia al grupo"]:::preg
+  P --> DW["Darwin: si compiten más los grupos,<br>ganan los grupos con más altruistas"]:::teo
+  P --> K["SALIDA 1 · PARENTESCO<br>ayudar a quien comparte mis genes<br>Burnstein: parientes cercanos y jóvenes"]:::teo
+  K --> H["¿Gen de la ayuda? NO<br>se heredan capacidades:<br>1/3 de la empatía afectiva"]:::teo
+  K --> SU["OJO · el suricato:<br>vigila después de comer<br>y es el primero en escapar"]:::ojo
+  P --> T["SALIDA 2 · RECIPROCIDAD · Trivers<br>hoy por ti, mañana por mí<br>si se detecta a los tramposos"]:::teo
+  K -->|"no explica ayudar<br>a extraños"| T
+  T --> AX["Lo modeliza Axelrod"]:::concl
+  classDef preg fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef teo fill:#ede9fe,stroke:#6d28d9,color:#0f172a
+  classDef caso fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef ojo fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  classDef concl fill:#dcfce7,stroke:#15803d,color:#0f172a
+```
+
+![Diagrama 04](_media/C08_AltruismoYConductaProsocial_Oral_04.png)
+
+
 - **El problema.** El altruismo no beneficia al individuo sino al grupo. Darwin propone que, si la competencia entre grupos supera a la competencia entre individuos, se seleccionan los grupos con más altruistas (diapositivas 31 y 32).
 - **Primera salida: el parentesco.** Cuanto mayor es la similitud genética entre dos individuos, más probable es que uno ayude al otro, en varias especies (Ridley y Dawkins, 1981, citados en Baron y Byrne, 2005, p. 41). En los estudios de Burnstein et al. (1994), con decisiones hipotéticas, los participantes ayudaban más a **parientes cercanos** que a lejanos o a no parientes, y más a parientes **jóvenes** que a mayores: por ejemplo, más a una pariente en edad de tener hijos que a una posmenopáusica (citados en Baron y Byrne, 2005, p. 42).
 - **¿Hay un gen de la ayuda?** No: Buck y Ginsberg (1991) no encontraron evidencia de un gen que determine la conducta prosocial. Lo que se hereda son **capacidades** para comunicar emociones y formar vínculos (citados en Baron y Byrne, 2005, p. 42). En más de 800 pares de gemelos y mellizos, la herencia explica alrededor de **un tercio** de la empatía afectiva y nada de la cognitiva; el resto depende del ambiente (Davis et al., 1994, citados en Baron y Byrne, 2005, p. 24). Esto responde al punto del programa sobre el papel de la herencia y del ambiente.
@@ -104,6 +155,28 @@ Baron y Byrne (2005, p. 37) ordenan cuatro teorías. Las tres primeras ponen el 
 - **Segunda salida: la reciprocidad (Trivers).** El parentesco no explica que ayudemos a extraños. El costo del acto altruista se compensa con la reciprocidad futura, siempre que se pueda **identificar a los tramposos** (diapositiva 36): hoy por ti, mañana por mí (Axelrod y Hamilton, 1981, pp. 2-3).
 
 ### 7:00-9:00 · Axelrod: la cooperación entre egoístas
+
+```mermaid
+graph TD
+  M["DILEMA DEL PRISIONERO<br>Tentación 5 > Cooperar 3 > Castigo 1 > Ingenuo 0"]:::preg
+  M --> U["UNA jugada:<br>traicionar es lo único estable"]:::ojo
+  M --> T["Torneo REPETIDO de Axelrod<br>200 jugadas · 14 y 62 estrategias"]:::caso
+  T --> TFT["Gana TIT FOR TAT · Rapoport<br>coopera primero y después<br>copia al otro"]:::teo
+  TFT --> R1["Nunca traiciona<br>primero"]:::teo
+  TFT --> R2["Responde a<br>la traición"]:::teo
+  TFT --> R3["Perdona"]:::teo
+  R1 --> CON["CONDICIÓN: sombra del futuro<br>volver a encontrarse · no perderse<br>en un mar anónimo"]:::concl
+  R2 --> CON
+  R3 --> CON
+  classDef preg fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef teo fill:#ede9fe,stroke:#6d28d9,color:#0f172a
+  classDef caso fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef ojo fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  classDef concl fill:#dcfce7,stroke:#15803d,color:#0f172a
+```
+
+![Diagrama 05](_media/C08_AltruismoYConductaProsocial_Oral_05.png)
+
 
 - **El dilema del prisionero:** si el otro coopera, me conviene traicionar; si traiciona, también. Pero si ambos traicionamos, quedamos peor que cooperando (Axelrod y Hamilton, 1981, p. 3). En **una sola jugada**, traicionar es la única estrategia estable (p. 4).
 - **El torneo:** el politólogo Robert Axelrod invitó a especialistas a mandar estrategias para un dilema repetido de **200 jugadas**. Compitieron **14** más una aleatoria. Ganó la más simple, **TIT FOR TAT**, presentada por Anatol Rapoport: cooperar primero y después copiar lo que hizo el otro. En la segunda ronda, con **62** estrategias de seis países, volvió a ganar (p. 5).
@@ -114,12 +187,51 @@ Baron y Byrne (2005, p. 37) ordenan cuatro teorías. Las tres primeras ponen el 
 
 ### 9:00-11:00 · Golden Balls: sin futuro
 
+```mermaid
+graph TD
+  J["DIVIDIR o ROBAR<br>una sola jugada · robar nunca da menos"]:::preg
+  J --> AX["Axelrod predice:<br>traición"]:::ojo
+  J --> DAT["287 episodios: divide el 53 %<br>reciprocidad con el voto previo"]:::caso
+  J --> N1["Nick · £13.600:<br>«voy a robar, después reparto»"]:::caso
+  N1 --> N2["Ibrahim duda, insiste<br>y elige dividir"]:::caso
+  N2 --> N3["Nick también divide:<br>£6.800 cada uno"]:::caso
+  N3 --> L["Cambió la ESTRUCTURA del juego<br>prosocial, pero estratégico"]:::concl
+  classDef preg fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef teo fill:#ede9fe,stroke:#6d28d9,color:#0f172a
+  classDef caso fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef ojo fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  classDef concl fill:#dcfce7,stroke:#15803d,color:#0f172a
+```
+
+![Diagrama 06](_media/C08_AltruismoYConductaProsocial_Oral_06.png)
+
+
 - **El juego:** dos finalistas eligen en secreto dividir o robar el pozo. Si los dos dividen, se reparten la mitad; si uno roba, se lleva todo; si ambos roban, nadie gana nada. Robar nunca da menos (van den Assem et al., 2012, pp. 2-3).
 - **Qué pasó en 287 episodios:** cada jugador dividió el **53 %** de las veces. Quien había recibido el voto del rival para echarlo del programa cooperó menos: **reciprocidad** (p. 3).
 - **Nick e Ibrahim (£13.600):** Nick anunció que iba a **robar** con total seguridad y prometió repartir después del programa. Ibrahim dudó, insistió en que dividieran los dos y finalmente dividió. **Nick también dividió**: los dos se llevaron £6.800 (Rauen y Belan, 2025, pp. 1, 5 y 10-15).
 - **Lectura:** es una sola jugada, así que Axelrod predice traición. Nick **cambió la estructura**: creó un compromiso fuera del juego y le dejó a Ibrahim la responsabilidad de la decisión. Fue conducta prosocial, pero, con las cuatro explicaciones en la mano, el motivo parece más estratégico que empático.
 
 ### 11:00-13:00 · Las bandas de la langosta: todo el futuro
+
+```mermaid
+graph TD
+  R["RECURSO COMÚN<br>cada uno gana pescando más;<br>si todos lo hacen, pierde el grupo"]:::preg
+  R --> B["BANDAS DE PUERTO<br>8 a 50 barcos<br>territorios no oficiales"]:::caso
+  B --> C["Defensa costosa:<br>cortar trampas<br>ilegal y riesgoso"]:::caso
+  B --> N["Normas: quién entra;<br>no sacar langostas chicas<br>ni hembras con huevos"]:::caso
+  B --> LEY["Años 70: límites en 4 islas<br>1995: ley de 7 zonas"]:::caso
+  C --> AX["Condiciones de Axelrod y Trivers:<br>reencuentro, reconocimiento, castigo"]:::concl
+  N --> AX
+  LEY --> DW["Darwin: prosperan los grupos<br>que cooperan"]:::concl
+  classDef preg fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef teo fill:#ede9fe,stroke:#6d28d9,color:#0f172a
+  classDef caso fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef ojo fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  classDef concl fill:#dcfce7,stroke:#15803d,color:#0f172a
+```
+
+![Diagrama 07](_media/C08_AltruismoYConductaProsocial_Oral_07.png)
+
 
 - **El dilema:** la langosta es un recurso común; cada pescador gana pescando más y el grupo pierde si todos lo hacen (Waring y Acheson, 2018, p. 2).
 - **La respuesta:** **bandas de puerto** de 8 a 50 barcos defienden territorios no oficiales. A quien entra sin permiso le cortan las trampas, aunque sea ilegal y arriesgado (p. 2).
@@ -129,11 +241,50 @@ Baron y Byrne (2005, p. 37) ordenan cuatro teorías. Las tres primeras ponen el 
 
 ### 13:00-14:00 · Un límite: el altruismo selectivo (recortable)
 
+```mermaid
+graph LR
+  RC["Recursos limitados<br>para ayudar a un grupo"]:::preg
+  RC --> EQ["Repartir parejo:<br>BIEN COMÚN"]:::concl
+  RC --> EG["Egoísmo:<br>primero yo"]:::ojo
+  RC --> AS["Altruismo selectivo:<br>empatía por uno solo<br>el niño con nombre y foto"]:::ojo
+  EG --> DES["El grupo queda<br>desatendido"]:::ojo
+  AS --> DES
+  DES --> LEC["Ni la empatía alcanza:<br>hacen falta reglas para todos,<br>como en la langosta"]:::concl
+  classDef preg fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef teo fill:#ede9fe,stroke:#6d28d9,color:#0f172a
+  classDef caso fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef ojo fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  classDef concl fill:#dcfce7,stroke:#15803d,color:#0f172a
+```
+
+![Diagrama 08](_media/C08_AltruismoYConductaProsocial_Oral_08.png)
+
+
 - **El problema:** cuando hay recursos limitados para ayudar a un grupo, lo mejor para el grupo es repartirlos de forma equitativa. Pero el **egoísmo** («primero yo») y la **empatía dirigida a un solo miembro** llevan al mismo resultado: el grupo queda desatendido. Las dos alternativas amenazan el **bien común** (Batson et al., 1999, citados en Baron y Byrne, 2005, p. 39).
 - **Ejemplo:** es mucho más fácil juntar ayuda para un niño con nombre y foto que para miles de niños desnutridos (Baron y Byrne, 2005, p. 39).
 - **Lectura:** la empatía, que en Batson era la fuente del altruismo puro, no alcanza para resolver un dilema social. Lo que sostiene el recurso común de la langosta no son los buenos sentimientos, sino **reglas, control y sanción** que valen para todos.
 
 ### 14:00-15:00 · Cierre
+
+```mermaid
+graph TD
+  C["¿Hay futuro, reconocimiento<br>y posibilidad de responder?"]:::preg
+  C -->|"sí: 200 jugadas"| AX["TORNEO<br>sostiene la reciprocidad"]:::caso
+  C -->|"no: una sola jugada"| GB["GOLDEN BALLS<br>promesas y estrategia"]:::caso
+  C -->|"sí: toda la vida"| L["LANGOSTA<br>normas y castigo"]:::caso
+  AX --> F["Importa menos el motivo<br>que la situación"]:::concl
+  GB --> F
+  L --> F
+  F --> FF["Con futuro, cooperar es la mejor jugada,<br>incluso para un egoísta.<br>Con un bien común, hacen falta reglas."]:::concl
+  classDef preg fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef teo fill:#ede9fe,stroke:#6d28d9,color:#0f172a
+  classDef caso fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef ojo fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  classDef concl fill:#dcfce7,stroke:#15803d,color:#0f172a
+```
+
+![Diagrama 09](_media/C08_AltruismoYConductaProsocial_Oral_09.png)
+
 
 | | Torneo de Axelrod | Golden Balls | Langosta de Maine |
 |---|---|---|---|

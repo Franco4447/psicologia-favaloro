@@ -1,9 +1,14 @@
-graph LR
-  O["Alguien necesita ayuda"] --> B["Empatía-altruismo<br>(Batson): ayudo por el otro"]
-  O --> C["Alivio del estado negativo<br>(Cialdini): ayudo para dejar de sentirme mal"]
-  O --> S["Alegría empática<br>(Smith et al.): ayudo para lograr algo"]
-  O --> G["Determinismo genético<br>(Burnstein): ayudo a quien comparte mis genes"]
-  B --> D["Motivo desinteresado"]
-  C --> I["Motivo egoísta"]
-  S --> I
-  G --> I
+graph TD
+  Q["¿Por qué cooperamos<br>si traicionar paga más?"]:::preg
+  Q --> PS["CONDUCTA PROSOCIAL<br>toda conducta social positiva,<br>con o sin motivo altruista"]:::teo
+  PS -->|"la incluye, más estricta"| AL["ALTRUISMO biológico<br>beneficia a un no pariente<br>a un costo propio"]:::teo
+  Q --> R1
+  subgraph REC["Recorrido"]
+    direction LR
+    R1["1. Motivos"] --> R2["2. Evolución"] --> R3["3. Axelrod"] --> R4["4. Golden Balls"] --> R5["5. Langosta"] --> R6["6. Límite de<br>la empatía"]
+  end
+  classDef preg fill:#dbeafe,stroke:#1d4ed8,color:#0f172a
+  classDef teo fill:#ede9fe,stroke:#6d28d9,color:#0f172a
+  classDef caso fill:#fef3c7,stroke:#b45309,color:#0f172a
+  classDef ojo fill:#fee2e2,stroke:#b91c1c,color:#0f172a
+  classDef concl fill:#dcfce7,stroke:#15803d,color:#0f172a
